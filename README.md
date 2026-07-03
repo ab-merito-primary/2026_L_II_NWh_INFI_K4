@@ -1,3 +1,4 @@
+# Projekt zaliczeniowy - Krzysztof Żyławy
 # Simple Flask App
 
 Aplikacja Dydaktyczna wyświetlająca imię i wiadomość w różnych formatach dla zajęć
@@ -7,7 +8,10 @@ o Continuous Integration, Continuous Delivery i Continuous Deployment.
 
   ```
   # tworzymy hermetyczne środowisko dla bibliotek aplikacji:
-  $ python -m venv .venv
+
+
+
+$ python -m venv .venv
 
   # aktywowanie hermetycznego środowiska
   $ source .venv/Source/activate
@@ -77,7 +81,7 @@ o Continuous Integration, Continuous Delivery i Continuous Deployment.
   $ yum install -y yum-utils
 
   $ yum-config-manager \
-      --add-repo \
+      --add-repo
       https://download.docker.com/linux/centos/docker-ce.repo
 
   $ yum makecache fast
